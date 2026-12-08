@@ -235,6 +235,7 @@ function calendarAddEvent() {
         var monthIndex = d.getMonth();
         var monthIndex = Number(monthIndex);
         var monthIndex = monthIndex + month;
+        if (monthIndex == 12) var monthIndex = 0;
     }
     const date = document.getElementById("calendarSetDate").value;
     var daysInMonth = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
