@@ -331,6 +331,7 @@ function calendarEventsToRemove() {
     const d = new Date();
     var month = d.getMonth();
     var month = month + Number(monthEntered);
+    if (month == 12) var month = 0;
     var thisData = calendarData[month][dateEntered];
     if(thisData == undefined) {
         options.innerHTML = "no events on this date...";
