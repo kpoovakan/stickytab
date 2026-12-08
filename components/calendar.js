@@ -165,6 +165,7 @@ async function getCalendarData() {
     pushToCalendar(frozen, 0, includeDayNum);
     //second month
     frozen = frozen + 1;
+    if (frozen == 12) frozen = 0;
     pushToCalendar(frozen, 1, includeDayNum);
     /*for (let i = 0; i < globalThis.calendarData.length; i++) {
         let thisKey = Object.keys(globalThis.calendarData)[i];
