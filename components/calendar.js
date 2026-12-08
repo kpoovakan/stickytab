@@ -145,6 +145,7 @@ async function getCalendarData() {
     //if(dataItems > 2) {
         var monthThis = d.getMonth();
         var monthNext = monthThis + 1;
+        if (monthNext == 12) monthNext = 0;
         var monthThis = String(monthThis);
         var monthNext = String(monthNext);
         for (let i = 0; i < dataItems; i++) {
